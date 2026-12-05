@@ -1,0 +1,6 @@
+{
+  "name": "Laundrykuy - Admin & Operations Console",
+  "description": "Konsol operasional dan pemantauan cloud real-time untuk layanan laundry Laundrykuy yang terhubung ke Cloud Firestore dengan mode simulasi lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
