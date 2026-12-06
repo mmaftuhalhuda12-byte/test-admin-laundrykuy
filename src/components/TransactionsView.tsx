@@ -95,8 +95,8 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({
               [
                 ['ALL', 'Semua Tipe'],
                 ['TOPUP', 'TOPUP'],
-                ['MACHINE_CYCLE', 'MACHINE_CYCLE'],
-                ['COURIER_ORDER', 'COURIER_ORDER'],
+                ['MACHINE_CYCLE', 'Siklus Mesin'],
+                ['COURIER_ORDER', 'Order Kurir'],
               ] as const
             ).map(([key, label]) => (
               <button

@@ -9,12 +9,12 @@ import type { FirebaseConfigData } from '../types/laundry';
  * dan tetap bisa dihubungkan kapan saja lewat modal "Pengaturan Firebase" di UI.
  */
 export const DEFAULT_FIREBASE_CONFIG: FirebaseConfigData = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY ?? '',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ?? '',
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID ?? '',
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ?? '',
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ?? '',
-  appId: import.meta.env.VITE_FIREBASE_APP_ID ?? '',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY ?? 'AIzaSyAp8eS8YGgpZ7SpN-yQhVrWNAvuYmEktIY',
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ?? 'laundrykuy-test.firebaseapp.com',
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID ?? 'laundrykuy-test',
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ?? 'laundrykuy-test.firebasestorage.app',
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ?? '1069390931320',
+  appId: import.meta.env.VITE_FIREBASE_APP_ID ?? '1:1069390931320:web:2136c96a12dccf8734148d',
   firestoreDatabaseId: import.meta.env.VITE_FIREBASE_DATABASE_ID ?? '',
 };
 
